@@ -1,0 +1,198 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f4fb;
+  color: #172554;
+}
+
+.form-wrapper {
+  max-width: 1050px;
+  margin: 40px auto;
+  background: white;
+  padding: 35px;
+  border-radius: 15px;
+  box-shadow: 0 5px 25px rgba(0,0,0,0.08);
+}
+
+.form-header {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.form-header h1 {
+  color: #0755c9;
+  margin-bottom: 10px;
+}
+
+.form-header p {
+  color: #64748b;
+}
+
+/* Progress */
+
+.progress-container {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 40px;
+  position: relative;
+}
+
+.progress-step {
+  text-align: center;
+  flex: 1;
+  color: #94a3b8;
+}
+
+.progress-step span {
+  width: 40px;
+  height: 40px;
+  background: #e2e8f0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: auto auto 10px;
+  border-radius: 50%;
+  font-weight: bold;
+}
+
+.progress-step.active {
+  color: #0755c9;
+  font-weight: bold;
+}
+
+.progress-step.active span {
+  background: #0755c9;
+  color: white;
+}
+
+/* Form */
+
+section h2 {
+  margin-bottom: 30px;
+  color: #102c58;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+}
+
+label {
+  display: block;
+  margin-bottom: 9px;
+  font-weight: 600;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  font-size: 15px;
+  outline: none;
+}
+
+input:focus,
+select:focus {
+  border-color: #0755c9;
+  box-shadow: 0 0 4px #0755c955;
+}
+
+.phone-field {
+  display: flex;
+  gap: 8px;
+}
+
+.phone-field select {
+  width: 45%;
+}
+
+.error {
+  color: #dc2626;
+  display: block;
+  margin-top: 7px;
+  font-size: 12px;
+}
+
+/* Buttons */
+
+.button-group {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 40px;
+  gap: 15px;
+}
+
+.button-group button {
+  padding: 14px 30px;
+  border: none;
+  border-radius: 7px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.back-btn {
+  background: #e2e8f0;
+  color: #172554;
+}
+
+.next-btn,
+.submit-btn {
+  background: #0755c9;
+  color: white;
+  margin-left: auto;
+}
+
+button:hover {
+  opacity: 0.85;
+}
+
+/* Review */
+
+.review-box {
+  background: #f0f6ff;
+  padding: 25px;
+  margin-top: 30px;
+  border-radius: 10px;
+  line-height: 2;
+}
+
+.review-box h3 {
+  margin-bottom: 10px;
+  color: #0755c9;
+}
+
+/* Mobile */
+
+@media(max-width: 650px) {
+
+  .form-wrapper {
+    margin: 10px;
+    padding: 20px;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .progress-step p {
+    font-size: 11px;
+  }
+
+  .phone-field {
+    flex-direction: column;
+  }
+
+  .phone-field select {
+    width: 100%;
+  }
+
+}
